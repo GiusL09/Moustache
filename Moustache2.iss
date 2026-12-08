@@ -55,7 +55,7 @@ Name: "desktopicon"; Description: "{cm:CreateDesktopIcon}"; GroupDescription: "{
 
 [Files]
 Source: "C:\Users\Eleve\Desktop\moustache_v4\moustache_v4\dist\Moustache\{#MyAppExeName}"; DestDir: "{app}"; Flags: ignoreversion
-Source: "C:\Users\Eleve\Desktop\moustache_v4\moustache_v4\dist\Moustache\_internal\*"; DestDir: "{app}"; Flags: ignoreversion
+Source: "C:\Users\Eleve\Desktop\moustache_v4\moustache_v4\dist\Moustache\*"; DestDir: "{app}"; Flags: recursesubdirs createallsubdirs ignoreversion
 ; NOTE: Don't use "Flags: ignoreversion" on any shared system files.
 
 [Registry]
